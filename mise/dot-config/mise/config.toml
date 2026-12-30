@@ -1,0 +1,21 @@
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+dotfiles.root = "~/.dotfiles"
+
+[settings.write_targets]
+tools = "~/.config/mise/conf.d/tools.toml"
+
+[dotfile_groups]
+zsh = { root = "zsh", dot_prefix = true }
+vim = { root = "vim", dot_prefix = true }
+tmux = { root = "tmux", dot_prefix = true }
+termcap = { root = "termcap", dot_prefix = true }
+emacs = { root = "emacs", dot_prefix = true }
+ghostty = { root = "ghostty", dot_prefix = true }
+starship = { root = "starship", dot_prefix = true }
+herdr = { root = "herdr", dot_prefix = true }
+mise = { root = "mise", dot_prefix = true }
+
+[dotfiles]
+"~/.zshrc/source_common" = { line = "source $HOME/.zshrc.common" }
+
